@@ -6,9 +6,17 @@
 </a>
 
 <p align="center">
-  <a href="https://ezn24.github.io/"><b>Website</b></a> &nbsp;·&nbsp;
-  <a href="https://ko-fi.com/ezn24"><b>Ko-fi</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/sponsors/ezn24"><b>Sponsor</b></a>
+  <a href="https://ezn24.github.io/"><b>Website ↗</b></a>
+</p>
+
+<p align="center">
+  DroidCar 由 AI 輔助開發，歡迎贊助一些 token 支持後續開發。<br>
+  DroidCar is built with AI assistance. Sponsor some tokens to keep development going.
+</p>
+
+<p align="center">
+  <a href="https://github.com/sponsors/ezn24"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ezn24/.github/main/profile/assets/sponsor-github-dark.svg"><img src="https://raw.githubusercontent.com/ezn24/.github/main/profile/assets/sponsor-github-light.svg" width="49%" alt="GitHub Sponsors"></picture></a>
+  <a href="https://ko-fi.com/ezn24"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ezn24/.github/main/profile/assets/sponsor-kofi-dark.svg"><img src="https://raw.githubusercontent.com/ezn24/.github/main/profile/assets/sponsor-kofi-light.svg" width="49%" alt="Ko-fi"></picture></a>
 </p>
 
 <br>
@@ -45,16 +53,6 @@ But almost every idea comes from actually using the software myself.
   <img src="https://raw.githubusercontent.com/ezn24/.github/main/profile/assets/droidcar-light.svg" width="100%" alt="DroidCar：Android 手機直接連上 CarPlay 車機，免 root。Connect an Android phone to a CarPlay head unit, no root.">
 </picture>
 </a>
-
-<p align="center">
-  DroidCar 由 AI 輔助開發，歡迎贊助一些 token 支持後續開發。<br>
-  DroidCar is built with AI assistance. Sponsor some tokens to keep development going.
-</p>
-
-<p align="center">
-  <a href="https://github.com/sponsors/ezn24"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ezn24/.github/main/profile/assets/sponsor-github-dark.svg"><img src="https://raw.githubusercontent.com/ezn24/.github/main/profile/assets/sponsor-github-light.svg" width="49%" alt="GitHub Sponsors"></picture></a>
-  <a href="https://ko-fi.com/ezn24"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ezn24/.github/main/profile/assets/sponsor-kofi-dark.svg"><img src="https://raw.githubusercontent.com/ezn24/.github/main/profile/assets/sponsor-kofi-light.svg" width="49%" alt="Ko-fi"></picture></a>
-</p>
 
 <br>
 
