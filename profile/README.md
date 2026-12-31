@@ -53,8 +53,10 @@
 
 <a href="https://ezn24.github.io/#translations">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://ezn24.github.io/assets/localization-dark.svg?v=bilingual-logos">
-  <img src="https://ezn24.github.io/assets/localization-light.svg?v=bilingual-logos" width="100%" alt="在地化貢獻：Weblate、Crowdin 參與專案與翻譯占比 (Localization contributions)">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://ezn24.github.io/assets/localization-phone-dark.svg?v=2">
+  <source media="(max-width: 600px)" srcset="https://ezn24.github.io/assets/localization-phone-light.svg?v=2">
+  <source media="(prefers-color-scheme: dark)" srcset="https://ezn24.github.io/assets/localization-dark.svg?v=2">
+  <img src="https://ezn24.github.io/assets/localization-light.svg?v=2" width="100%" alt="在地化貢獻：Weblate、Crowdin 參與專案與翻譯占比 (Localization contributions)">
 </picture>
 </a>
 
