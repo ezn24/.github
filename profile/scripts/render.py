@@ -54,7 +54,7 @@ def label(c, n, left, right, y=22, w=900):
             + f'<path d="M0 {y+17}H{w}" stroke="{c["line"]}"/>')
 
 def hero(c):
-    b = label(c, "01", "/ HELLO, WORLD", "OPEN SOURCE · LOCALIZATION")
+    b = label(c, "01", "/ HELLO, WORLD", "EZN24.GITHUB.IO ↗")
     size, y = 148, 196
     _, w1 = text("Just a", 0, y, size, "", "display", -6)
     _, w2 = text("user.", 0, y, size, "", "display", -2)

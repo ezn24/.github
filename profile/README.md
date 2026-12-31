@@ -1,13 +1,9 @@
 <a href="https://ezn24.github.io/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ezn24/.github/main/profile/assets/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/ezn24/.github/main/profile/assets/hero-light.svg" width="100%" alt="Just a user. 讓日常用的軟體，更順手一點。 Making everyday software feel a little better.">
+  <img src="https://raw.githubusercontent.com/ezn24/.github/main/profile/assets/hero-light.svg" width="100%" alt="Just a user. 讓日常用的軟體，更順手一點。 Making everyday software feel a little better. (ezn24.github.io)">
 </picture>
 </a>
-
-<p align="center">
-  <a href="https://ezn24.github.io/"><b>Website ↗</b></a>
-</p>
 
 <p align="center">
   如果我的項目或翻譯有幫到你，歡迎贊助一些 token，支持我繼續做下去。<br>
