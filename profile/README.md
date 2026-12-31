@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  DroidCar 由 AI 輔助開發，歡迎贊助一些 token 支持後續開發。<br>
-  DroidCar is built with AI assistance. Sponsor some tokens to keep development going.
+  如果我的項目或翻譯有幫到你，歡迎贊助一些 token，支持我繼續做下去。<br>
+  If my projects or translations have helped you, sponsor some tokens to keep them going.
 </p>
 
 <p align="center">
