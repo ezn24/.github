@@ -112,21 +112,21 @@ def focus(c):
         ("flask", "自己想到的實驗性功能", "Experimental ideas"),
         ("sliders", "把「感覺哪裡怪怪的」變得更順手", "Tiny tweaks that make apps feel better"),
     ]
-    b = T("我主要會參與", 0, 28, 24, c["ink"], "semi") + T("Most of my contributions are related to", 900, 28, 20, c["muted"], anchor="end")
+    b = T("我主要會參與", 0, 22, 19, c["ink"], "semi") + T("Most of my contributions are related to", 900, 22, 17, c["muted"], anchor="end")
     for i, (icon, zh, en) in enumerate(items):
-        x, y = (i % 2) * 459, 54 + (i // 2) * 174
-        b += f'<rect x="{x+.5}" y="{y+.5}" width="440" height="155" rx="18" fill="{c["panel"]}" stroke="{c["line"]}"/>'
-        b += f'<g transform="translate({x+22} {y+22}) scale(1.5)" fill="none" stroke="{c["accent"]}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{ICONS[icon]}</g>'
-        b += T(zh, x + 24, y + 97, 24, c["ink"], "semi") + T(en, x + 24, y + 129, 20, c["muted"])
+        x, y = (i % 2) * 456, 40 + (i // 2) * 84
+        b += f'<rect x="{x+.5}" y="{y+.5}" width="443" height="71" rx="12" fill="{c["panel"]}" stroke="{c["line"]}"/>'
+        b += f'<g transform="translate({x+18} {y+23}) scale(1.08)" fill="none" stroke="{c["accent"]}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{ICONS[icon]}</g>'
+        b += T(zh, x + 60, y + 31, 19, c["ink"], "semi") + T(en, x + 60, y + 55, 17, c["muted"])
     rows = [("系統 OS", ["Windows", "Linux", "Android", "iOS"]), ("語言 Languages", ["繁體中文", "廣東話", "简体中文", "English"])]
     for r, (name, vals) in enumerate(rows):
-        y = 442 + r * 54
-        b += T(name, 0, y, 20, c["muted"])
+        y = 242 + r * 38
+        b += T(name, 0, y, 17, c["muted"])
         for j, v in enumerate(vals):
-            b += T(v, 232 + j * 178, y, 22, c["ink"], "semi")
+            b += T(v, 232 + j * 178, y, 18, c["ink"], "semi")
         if r == 0:
-            b += f'<path d="M0 {y+20}H900" stroke="{c["line"]}"/>'
-    return wrap(900, 514, "貢獻方向、使用系統與語言", b)
+            b += f'<path d="M0 {y+14}H900" stroke="{c["line"]}"/>'
+    return wrap(900, 292, "貢獻方向、使用系統與語言", b)
 
 for name, c in THEMES.items():
     files = {
