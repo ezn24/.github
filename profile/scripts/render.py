@@ -128,12 +128,24 @@ def focus(c):
             b += f'<path d="M0 {y+14}H900" stroke="{c["line"]}"/>'
     return wrap(900, 292, "貢獻方向、使用系統與語言", b)
 
+def sponsor(c, title, sub, color, icon):
+    b = f'<rect x=".5" y=".5" width="443" height="71" rx="12" fill="{c["panel"]}" stroke="{c["line"]}"/>'
+    b += f'<g transform="translate(18 23) scale(1.08)" fill="none" stroke="{color}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">{icon}</g>'
+    b += T(title, 60, 31, 19, c["ink"], "semi") + T(sub, 60, 55, 17, c["muted"])
+    b += f'<path d="M408 42l12-12M410 30h10v10" fill="none" stroke="{c["muted"]}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>'
+    return wrap(444, 72, title, b)
+
+HEART = '<path d="M12 20.500C5 15.500 3 12 3 8.800A4.700 4.700 0 0 1 12 6.900 4.700 4.700 0 0 1 21 8.800C21 12 19 15.500 12 20.500z"/>'
+CUP = '<path d="M4 9h13v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM17 11h1.500a2.500 2.500 0 0 1 0 5H17M8 3v2.500M12.500 3v2.500"/>'
+
 for name, c in THEMES.items():
     files = {
         "hero": hero(c),
         "about": wrap(900, 42, "About", label(c, "02", "/ THE PERSON BEHIND", "A WORK IN PROGRESS")),
         "focus": focus(c),
         "droidcar": droidcar(c),
+        "sponsor-github": sponsor(c, "GitHub Sponsors", "贊助 Sponsor", "#ea4aaa", HEART),
+        "sponsor-kofi": sponsor(c, "Ko-fi", "請我喝杯咖啡 Buy me a coffee", "#ff5e5b", CUP),
         "translation": wrap(900, 58, "Lost? In translation", label(c, "04", "/ LOST? IN TRANSLATION", "WEBLATE · CROWDIN")),
         "play": wrap(900, 42, "Play", label(c, "05", "/ COMMITS, BUT PLAYABLE", "STILL LEARNING, STILL MAKING")),
     }
