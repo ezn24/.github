@@ -11,7 +11,6 @@ FONTS = {
     "display": TTFont(I + "InterDisplay-Bold.otf"),
     "semi": TTFont(I + "Inter-SemiBold.otf"),
     "text": TTFont(I + "Inter-Medium.otf"),
-    "mono": TTFont("/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"),
     "cjk": TTFont("/usr/share/fonts/opentype/noto/NotoSansCJK-Medium.ttc", fontNumber=4),
     "cjkb": TTFont("/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc", fontNumber=4),
 }
@@ -48,13 +47,13 @@ def wrap(w, h, title, body, style=""):
             f'<title>{title}</title>{"<style>"+style+"</style>" if style else ""}{body}</svg>\n')
 
 def label(c, n, left, right, y=22, w=900):
-    b, lw = text(n, 0, y, 14, c["accent"], "mono", 1)
-    return (b + T(left, lw + 16, y, 14, c["muted"], "mono", 1)
-            + T(right, w, y, 14, c["muted"], "mono", 1, "end")
-            + f'<path d="M0 {y+17}H{w}" stroke="{c["line"]}"/>')
+    b, lw = text(n, 0, y, 11.5, c["accent"], "semi", .6)
+    return (b + T(left, lw + 10, y, 11.5, c["muted"], "text", .9)
+            + T(right, w, y, 11.5, c["muted"], "text", .9, "end")
+            + f'<path d="M0 {y+14}H{w}" stroke="{c["line"]}"/>')
 
 def hero(c):
-    b = label(c, "01", "/ HELLO, WORLD", "EZN24.GITHUB.IO ↗")
+    b = label(c, "01", "HELLO, WORLD", "EZN24.GITHUB.IO ↗")
     size, y = 148, 196
     _, w1 = text("Just a", 0, y, size, "", "display", -6)
     _, w2 = text("user.", 0, y, size, "", "display", -2)
@@ -72,7 +71,7 @@ def hero(c):
     return wrap(900, 384, "Just a user. 讓日常用的軟體，更順手一點。", b, css)
 
 def droidcar(c):
-    b = label(c, "03", "/ NOW BUILDING", "KOTLIN · ANDROID")
+    b = label(c, "03", "NOW BUILDING", "KOTLIN · ANDROID")
     b += ('<defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#101B3D"/><stop offset="1" stop-color="#0B7A86"/></linearGradient>'
           '<clipPath id="m"><rect x="508" y="80" width="236" height="176" rx="12"/></clipPath></defs>')
     b += T("DroidCar", -3, 128, 66, c["ink"], "display", -2)
@@ -141,13 +140,13 @@ CUP = '<path d="M4 9h13v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM17 11h1.500a2.500 2.500
 for name, c in THEMES.items():
     files = {
         "hero": hero(c),
-        "about": wrap(900, 42, "About", label(c, "02", "/ THE PERSON BEHIND", "A WORK IN PROGRESS")),
+        "about": wrap(900, 42, "About", label(c, "02", "THE PERSON BEHIND", "A WORK IN PROGRESS")),
         "focus": focus(c),
         "droidcar": droidcar(c),
         "sponsor-github": sponsor(c, "GitHub Sponsors", "贊助 Sponsor", "#ea4aaa", HEART),
         "sponsor-kofi": sponsor(c, "Ko-fi", "請我喝杯咖啡 Buy me a coffee", "#ff5e5b", CUP),
-        "translation": wrap(900, 58, "Lost? In translation", label(c, "04", "/ LOST? IN TRANSLATION", "WEBLATE · CROWDIN")),
-        "play": wrap(900, 42, "Play", label(c, "05", "/ COMMITS, BUT PLAYABLE", "STILL LEARNING, STILL MAKING")),
+        "translation": wrap(900, 58, "Lost? In translation", label(c, "04", "LOST? IN TRANSLATION", "WEBLATE · CROWDIN")),
+        "play": wrap(900, 42, "Play", label(c, "05", "COMMITS, BUT PLAYABLE", "STILL LEARNING, STILL MAKING")),
     }
     for f, svg in files.items():
         (OUT / f"{f}-{name}.svg").write_text(svg, encoding="utf-8")
